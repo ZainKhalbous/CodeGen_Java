@@ -12,7 +12,7 @@ public class CodeGen {
 
     public static void main(String[] args) throws Exception {
 
-        File xml = new File("r.xml");
+        File xml = new File("example.xml");
         Document doc = DocumentBuilderFactory.newInstance()
                 .newDocumentBuilder()
                 .parse(xml);
